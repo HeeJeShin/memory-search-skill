@@ -1,0 +1,14 @@
+{
+  "name": "memory-search-skill",
+  "private": true,
+  "description": "검색 엔진 없이 TypeScript로 만드는 메모리 검색 (2-gram 역인덱스 + BM25)",
+  "scripts": {
+    "test": "tsx --test test/*.test.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.9.3"
+  }
+}
